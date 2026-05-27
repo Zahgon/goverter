@@ -78,63 +78,25 @@ type MethodContext struct {
 	TargetVar *jen.Statement
 }
 
-func (ctx *MethodContext) HasSeen(source *xtype.Type) bool {
-	if !source.Named {
-		return false
-	}
-	typeString := source.NamedType.String()
-	_, ok := ctx.SeenNamed[typeString]
-	return ok
-}
+func (ctx *MethodContext) HasSeen(source *xtype.Type) bool { _ = "STUB: not implemented"; return false }
 
-func (ctx *MethodContext) MarkSeen(source *xtype.Type) {
-	if !source.Named {
-		return
-	}
-	typeString := source.NamedType.String()
-	ctx.SeenNamed[typeString] = struct{}{}
-}
+func (ctx *MethodContext) MarkSeen(source *xtype.Type) { _ = "STUB: not implemented"; return }
 
-func (ctx *MethodContext) SetErrorTargetVar(m *jen.Statement) {
-	if ctx.TargetVar == nil {
-		ctx.TargetVar = m
-	}
-}
+func (ctx *MethodContext) SetErrorTargetVar(m *jen.Statement) { _ = "STUB: not implemented"; return }
 
 func (ctx *MethodContext) Field(target *xtype.Type, name string) *config.FieldMapping {
-	if ctx.FieldsTarget != target.String {
-		return emptyMapping
-	}
-
-	prop, ok := ctx.Conf.Fields[name]
-	if !ok {
-		return emptyMapping
-	}
-	return prop
+	_ = "STUB: not implemented"
+	return nil
 }
 
 func (ctx *MethodContext) DefinedFields(target *xtype.Type) map[string]struct{} {
-	if ctx.FieldsTarget != target.String {
-		return emptyFields
-	}
-
-	f := map[string]struct{}{}
-	for name := range ctx.Conf.Fields {
-		f[name] = struct{}{}
-	}
-	return f
+	_ = "STUB: not implemented"
+	return nil
 }
 
 func (ctx *MethodContext) DefinedEnumFields(target *xtype.Type) map[string]struct{} {
-	if ctx.FieldsTarget != target.String {
-		return emptyFields
-	}
-
-	f := map[string]struct{}{}
-	for name := range ctx.Conf.EnumMapping.Map {
-		f[name] = struct{}{}
-	}
-	return f
+	_ = "STUB: not implemented"
+	return nil
 }
 
 var (

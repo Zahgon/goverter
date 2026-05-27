@@ -8,18 +8,11 @@ import simple "github.com/jmattheis/goverter/example/simple"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source []simple.Input) []simple.Output {
-	var simpleOutputList []simple.Output
-	if source != nil {
-		simpleOutputList = make([]simple.Output, len(source))
-		for i := 0; i < len(source); i++ {
-			simpleOutputList[i] = c.simpleInputToSimpleOutput(source[i])
-		}
-	}
-	return simpleOutputList
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) simpleInputToSimpleOutput(source simple.Input) simple.Output {
-	var simpleOutput simple.Output
-	simpleOutput.Name = source.Name
-	simpleOutput.Age = source.Age
-	return simpleOutput
+	_ = "STUB: not implemented"
+	return *new(simple.Output)
 }

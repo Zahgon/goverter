@@ -8,10 +8,6 @@ import usezerovalueonpointerinconsistency "github.com/jmattheis/goverter/example
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source usezerovalueonpointerinconsistency.Input) usezerovalueonpointerinconsistency.Output {
-	var exampleOutput usezerovalueonpointerinconsistency.Output
-	if source.Name != nil {
-		exampleOutput.Name = *source.Name
-	}
-	exampleOutput.Age = source.Age
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(usezerovalueonpointerinconsistency.Output)
 }

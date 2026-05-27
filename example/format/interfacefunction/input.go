@@ -17,9 +17,4 @@ type Converter interface {
 	ConvertPerson(source common.DBPerson) common.APIPerson
 }
 
-func SQLStringToPString(value sql.NullString) *string {
-	if value.Valid {
-		return &value.String
-	}
-	return nil
-}
+func SQLStringToPString(value sql.NullString) *string { _ = "STUB: not implemented"; return nil }

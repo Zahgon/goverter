@@ -1,10 +1,5 @@
 package errors
 
-import (
-	"fmt"
-	"strings"
-)
-
 // This example illustrates, that goverter automatically handles errors in sub converters
 
 // goverter:converter
@@ -14,24 +9,11 @@ type Converter interface {
 	ToDBApartment(source APIApartment) (DBApartment, error)
 }
 
-func ToAPIPerson(value DBPerson) APIPerson {
-	return APIPerson{
-		ID:       value.ID,
-		FullName: fmt.Sprintf("%s %s", value.FirstName, value.LastName),
-	}
-}
+func ToAPIPerson(value DBPerson) APIPerson { _ = "STUB: not implemented"; return *new(APIPerson) }
 
 func ToDBPerson(value APIPerson) (DBPerson, error) {
-	names := strings.Fields(value.FullName)
-	if len(names) != 2 {
-		return DBPerson{}, fmt.Errorf("could not convert")
-	}
-	person := DBPerson{
-		ID:        value.ID,
-		FirstName: names[0],
-		LastName:  names[1],
-	}
-	return person, nil
+	_ = "STUB: not implemented"
+	return *new(DBPerson), nil
 }
 
 type DBApartment struct {

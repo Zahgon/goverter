@@ -4,7 +4,6 @@
 package generated
 
 import (
-	"fmt"
 	input "github.com/jmattheis/goverter/example/enum/map-panic/input"
 	output "github.com/jmattheis/goverter/example/enum/map-panic/output"
 )
@@ -12,14 +11,6 @@ import (
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source input.Color) output.Color {
-	var outputColor output.Color
-	switch source {
-	case input.Gray:
-		panic(fmt.Sprintf("unexpected enum element: %v", source))
-	case input.Green:
-		outputColor = output.Green
-	default:
-		panic(fmt.Sprintf("unexpected enum element: %v", source))
-	}
-	return outputColor
+	_ = "STUB: not implemented"
+	return *new(output.Color)
 }

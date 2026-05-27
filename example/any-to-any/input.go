@@ -6,9 +6,7 @@ type Converter interface {
 	Convert(Input) Output
 }
 
-func ConvertAny(value interface{}) interface{} {
-	return value
-}
+func ConvertAny(value interface{}) interface{} { _ = "STUB: not implemented"; return nil }
 
 type Input struct{ Value interface{} }
 type Output struct{ Value interface{} }

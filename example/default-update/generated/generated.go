@@ -8,13 +8,6 @@ import defaultupdate "github.com/jmattheis/goverter/example/default-update"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source *defaultupdate.Input) *defaultupdate.Output {
-	pExampleOutput := defaultupdate.NewOutput()
-	if source != nil {
-		(*pExampleOutput).Age = (*source).Age
-		if (*source).Name != nil {
-			xstring := *(*source).Name
-			(*pExampleOutput).Name = &xstring
-		}
-	}
-	return pExampleOutput
+	_ = "STUB: not implemented"
+	return nil
 }

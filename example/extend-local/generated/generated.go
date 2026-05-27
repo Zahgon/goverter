@@ -8,8 +8,6 @@ import extendlocal "github.com/jmattheis/goverter/example/extend-local"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source extendlocal.Input) extendlocal.Output {
-	var exampleOutput extendlocal.Output
-	exampleOutput.Name = source.Name
-	exampleOutput.Age = extendlocal.IntToString(source.Age)
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(extendlocal.Output)
 }

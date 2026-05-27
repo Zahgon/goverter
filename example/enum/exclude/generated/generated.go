@@ -4,12 +4,14 @@
 package generated
 
 import (
-	exclude "github.com/jmattheis/goverter/example/enum/exclude"
 	"time"
+
+	exclude "github.com/jmattheis/goverter/example/enum/exclude"
 )
 
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source exclude.MyDuration) time.Duration {
-	return time.Duration(source)
+	_ = "STUB: not implemented"
+	return *new(time.Duration)
 }

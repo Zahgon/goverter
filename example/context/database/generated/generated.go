@@ -8,9 +8,6 @@ import database "github.com/jmattheis/goverter/example/context/database"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source database.PostInput, context database.Database) (database.PostOutput, error) {
-	var examplePostOutput database.PostOutput
-	examplePostOutput.ID = source.ID
-	examplePostOutput.Body = source.Body
-	examplePostOutput.Editable = database.QueryEditable(source.ID, context)
-	return examplePostOutput, nil
+	_ = "STUB: not implemented"
+	return *new(database.PostOutput), nil
 }

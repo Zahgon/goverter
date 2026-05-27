@@ -8,12 +8,13 @@ type Converter interface {
 }
 
 func ConvertUnderlying(s int) string {
+	_ = "STUB: not implemented"
+
+	// these would be used too
+	// func ConvertUnderlying(s int) OutputID
+	// func ConvertUnderlying(s InputID) string
 	return ""
 }
-
-// these would be used too
-// func ConvertUnderlying(s int) OutputID
-// func ConvertUnderlying(s InputID) string
 
 type InputID int
 type OutputID string

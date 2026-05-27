@@ -16,7 +16,4 @@ type Output struct {
 	Name *string
 }
 
-func NewOutput() *Output {
-	name := "jmattheis"
-	return &Output{Age: 42, Name: &name}
-}
+func NewOutput() *Output { _ = "STUB: not implemented"; return nil }

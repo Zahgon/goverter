@@ -19,17 +19,11 @@ type Converter interface {
 	ConvertPerson(source common.DBPerson) common.APIPerson
 }
 
-func SQLStringToPString(value sql.NullString) *string {
-	if value.Valid {
-		return &value.String
-	}
+func SQLStringToPString(value sql.NullString) *string { _ = "STUB: not implemented"; return nil }
+
+func ConvertToApartmentMap(c Converter, source []common.DBApartment) map[uint]common.APIApartment {
+	_ = "STUB: not implemented"
 	return nil
 }
 
-func ConvertToApartmentMap(c Converter, source []common.DBApartment) map[uint]common.APIApartment {
-	m := make(map[uint]common.APIApartment)
-	for _, apartment := range source {
-		m[apartment.Position] = c.ConvertApartment(apartment) // !! this is not supported in some formats
-	}
-	return m
-}
+// !! this is not supported in some formats

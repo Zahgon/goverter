@@ -5,13 +5,4 @@ package b
 
 type RootBImpl struct{}
 
-func (c *RootBImpl) Convert(source []string) []string {
-	var stringList []string
-	if source != nil {
-		stringList = make([]string, len(source))
-		for i := 0; i < len(source); i++ {
-			stringList[i] = source[i]
-		}
-	}
-	return stringList
-}
+func (c *RootBImpl) Convert(source []string) []string { _ = "STUB: not implemented"; return nil }

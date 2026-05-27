@@ -8,18 +8,11 @@ import extendlocalcomplex "github.com/jmattheis/goverter/example/extend-local-co
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source []extendlocalcomplex.InputPerson) []extendlocalcomplex.OutputPerson {
-	var exampleOutputPersonList []extendlocalcomplex.OutputPerson
-	if source != nil {
-		exampleOutputPersonList = make([]extendlocalcomplex.OutputPerson, len(source))
-		for i := 0; i < len(source); i++ {
-			exampleOutputPersonList[i] = c.exampleInputPersonToExampleOutputPerson(source[i])
-		}
-	}
-	return exampleOutputPersonList
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) exampleInputPersonToExampleOutputPerson(source extendlocalcomplex.InputPerson) extendlocalcomplex.OutputPerson {
-	var exampleOutputPerson extendlocalcomplex.OutputPerson
-	exampleOutputPerson.Name = source.Name
-	exampleOutputPerson.Friends = extendlocalcomplex.ExtractFriendNames(source.Friends)
-	return exampleOutputPerson
+	_ = "STUB: not implemented"
+	return *new(extendlocalcomplex.OutputPerson)
 }

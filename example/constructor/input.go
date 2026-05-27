@@ -1,7 +1,6 @@
 package example
 
 import (
-	"bytes"
 	"io"
 )
 
@@ -12,9 +11,7 @@ type ConverterGlobalMethod interface {
 	Convert(source *Input) *Output
 }
 
-func ReaderForBytes(content []byte) io.Reader {
-	return bytes.NewReader(content)
-}
+func ReaderForBytes(content []byte) io.Reader { _ = "STUB: not implemented"; return *new(io.Reader) }
 
 // You can also specify this method for a specific property conversion
 

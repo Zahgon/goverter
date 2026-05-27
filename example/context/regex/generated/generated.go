@@ -8,18 +8,11 @@ import regex "github.com/jmattheis/goverter/example/context/regex"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source map[string]regex.Input, context string) map[string]regex.Output {
-	var mapStringExampleOutput map[string]regex.Output
-	if source != nil {
-		mapStringExampleOutput = make(map[string]regex.Output, len(source))
-		for key, value := range source {
-			mapStringExampleOutput[key] = c.exampleInputToExampleOutput(value, context)
-		}
-	}
-	return mapStringExampleOutput
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) exampleInputToExampleOutput(source regex.Input, context string) regex.Output {
-	var exampleOutput regex.Output
-	exampleOutput.Name = source.Name
-	exampleOutput.CreatedAt = regex.FormatTime(source.CreatedAt, context)
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(regex.Output)
 }

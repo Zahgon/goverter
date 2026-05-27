@@ -8,8 +8,6 @@ import mappath "github.com/jmattheis/goverter/example/map-path"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source mappath.Input) mappath.Output {
-	var exampleOutput mappath.Output
-	exampleOutput.Age = source.Age
-	exampleOutput.Surname = source.Nested.LastName
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(mappath.Output)
 }

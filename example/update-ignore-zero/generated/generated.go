@@ -8,29 +8,13 @@ import updateignorezero "github.com/jmattheis/goverter/example/update-ignore-zer
 type WithIgnoreImpl struct{}
 
 func (c *WithIgnoreImpl) Convert(source updateignorezero.Input, target *updateignorezero.Output) {
-	if source.Name != "" {
-		target.Name = source.Name
-	}
-	if source.Age != 0 {
-		target.Age = source.Age
-	}
-	if source.Cool != false {
-		target.Cool = source.Cool
-	}
-	if source.Address != nil {
-		xstring := *source.Address
-		target.Address = &xstring
-	}
+	_ = "STUB: not implemented"
+	return
 }
 
 type WithoutIgnoreImpl struct{}
 
 func (c *WithoutIgnoreImpl) Convert(source updateignorezero.Input, target *updateignorezero.Output) {
-	target.Name = source.Name
-	target.Age = source.Age
-	target.Cool = source.Cool
-	if source.Address != nil {
-		xstring := *source.Address
-		target.Address = &xstring
-	}
+	_ = "STUB: not implemented"
+	return
 }

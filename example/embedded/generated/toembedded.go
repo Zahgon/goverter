@@ -8,14 +8,11 @@ import embedded "github.com/jmattheis/goverter/example/embedded"
 type ToConverterImpl struct{}
 
 func (c *ToConverterImpl) ToEmbedded(source embedded.FlatPerson) embedded.Person {
-	var examplePerson embedded.Person
-	examplePerson.Address = c.ToEmbeddedAddress(source)
-	examplePerson.Name = source.Name
-	return examplePerson
+	_ = "STUB: not implemented"
+	return *new(embedded.Person)
 }
+
 func (c *ToConverterImpl) ToEmbeddedAddress(source embedded.FlatPerson) embedded.Address {
-	var exampleAddress embedded.Address
-	exampleAddress.Street = source.StreetName
-	exampleAddress.ZipCode = source.ZipCode
-	return exampleAddress
+	_ = "STUB: not implemented"
+	return *new(embedded.Address)
 }

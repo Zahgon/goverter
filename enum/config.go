@@ -15,11 +15,4 @@ type IDPattern struct {
 
 type IDPatterns []IDPattern
 
-func (ids IDPatterns) Matches(path, name string) bool {
-	for _, id := range ids {
-		if id.Path.MatchString(path) && id.Name.MatchString(name) {
-			return true
-		}
-	}
-	return false
-}
+func (ids IDPatterns) Matches(path, name string) bool { _ = "STUB: not implemented"; return false }

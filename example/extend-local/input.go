@@ -1,7 +1,5 @@
 package example
 
-import "fmt"
-
 // goverter:converter
 // goverter:extend IntToString
 type Converter interface {
@@ -16,6 +14,4 @@ type Output struct {
 	Age  string
 }
 
-func IntToString(i int) string {
-	return fmt.Sprint(i)
-}
+func IntToString(i int) string { _ = "STUB: not implemented"; return "" }

@@ -8,7 +8,6 @@ import ignoremissing "github.com/jmattheis/goverter/example/ignore-missing"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source ignoremissing.Input) ignoremissing.Output {
-	var exampleOutput ignoremissing.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(ignoremissing.Output)
 }

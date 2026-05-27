@@ -8,11 +8,6 @@ import extendwitherror "github.com/jmattheis/goverter/example/extend-with-error"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source extendwitherror.Input) (extendwitherror.Output, error) {
-	var exampleOutput extendwitherror.Output
-	xint, err := extendwitherror.StringToInt(source.Value)
-	if err != nil {
-		return exampleOutput, err
-	}
-	exampleOutput.Value = xint
-	return exampleOutput, nil
+	_ = "STUB: not implemented"
+	return *new(extendwitherror.Output), nil
 }

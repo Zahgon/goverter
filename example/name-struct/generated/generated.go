@@ -8,7 +8,6 @@ import namestruct "github.com/jmattheis/goverter/example/name-struct"
 type RenamedConverter struct{}
 
 func (c *RenamedConverter) Convert(source namestruct.Input) namestruct.Output {
-	var exampleOutput namestruct.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(namestruct.Output)
 }

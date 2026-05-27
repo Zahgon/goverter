@@ -1,13 +1,8 @@
 package goverter
 
 import (
-	"os"
-	"path/filepath"
-
-	"github.com/jmattheis/goverter/comments"
 	"github.com/jmattheis/goverter/config"
 	"github.com/jmattheis/goverter/enum"
-	"github.com/jmattheis/goverter/generator"
 )
 
 // GenerateConfig the config for generating a converter.
@@ -27,52 +22,11 @@ type GenerateConfig struct {
 }
 
 // GenerateConverters generates converters.
-func GenerateConverters(c *GenerateConfig) error {
-	files, err := generateConvertersRaw(c)
-	if err != nil {
-		return err
-	}
-
-	return writeFiles(files)
-}
+func GenerateConverters(c *GenerateConfig) error { _ = "STUB: not implemented"; return nil }
 
 func generateConvertersRaw(c *GenerateConfig) (map[string][]byte, error) {
-	rawConverters, err := comments.ParseDocs(comments.ParseDocsConfig{
-		BuildTags:      c.BuildTags,
-		PackagePattern: c.PackagePatterns,
-		WorkingDir:     c.WorkingDir,
-	})
-	if err != nil {
-		return nil, err
-	}
-
-	converters, err := config.Parse(&config.Raw{
-		BuildTags:  c.BuildTags,
-		WorkDir:    c.WorkingDir,
-		Converters: rawConverters,
-		Global:     c.Global,
-
-		OuputBuildConstraint: c.OutputBuildConstraint,
-
-		EnumTransformers: c.EnumTransformers,
-	})
-	if err != nil {
-		return nil, err
-	}
-
-	return generator.Generate(converters, generator.Config{
-		BuildConstraint: c.OutputBuildConstraint,
-	})
+	_ = "STUB: not implemented"
+	return nil, nil
 }
 
-func writeFiles(files map[string][]byte) error {
-	for path, content := range files {
-		if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
-			return err
-		}
-		if err := os.WriteFile(path, content, 0o644); err != nil {
-			return err
-		}
-	}
-	return nil
-}
+func writeFiles(files map[string][]byte) error { _ = "STUB: not implemented"; return nil }

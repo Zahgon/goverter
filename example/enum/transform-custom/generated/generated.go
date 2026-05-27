@@ -4,23 +4,12 @@
 package generated
 
 import (
-	"fmt"
 	example "goverter/example"
 )
 
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source example.InputColor) example.OutputColor {
-	var exampleOutputColor example.OutputColor
-	switch source {
-	case example.ColorBlue:
-		exampleOutputColor = example.Blue
-	case example.ColorGreen:
-		exampleOutputColor = example.Green
-	case example.ColorRed:
-		exampleOutputColor = example.Red
-	default:
-		panic(fmt.Sprintf("unexpected enum element: %v", source))
-	}
-	return exampleOutputColor
+	_ = "STUB: not implemented"
+	return *new(example.OutputColor)
 }

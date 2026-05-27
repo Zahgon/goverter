@@ -8,8 +8,6 @@ import mapfield "github.com/jmattheis/goverter/example/map-field"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source mapfield.Input) mapfield.Output {
-	var exampleOutput mapfield.Output
-	exampleOutput.Age = source.Age
-	exampleOutput.Surname = source.LastName
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(mapfield.Output)
 }

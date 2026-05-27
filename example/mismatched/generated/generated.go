@@ -8,30 +8,21 @@ import mismatched "github.com/jmattheis/goverter/example/mismatched"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source mismatched.DBCustomers) mismatched.APICustomers {
-	var mismatchedAPICustomers mismatched.APICustomers
-	if source != nil {
-		mismatchedAPICustomers = make(mismatched.APICustomers, len(source))
-		for i := 0; i < len(source); i++ {
-			mismatchedAPICustomers[i] = c.ToApiCustomer(source[i])
-		}
-	}
-	return mismatchedAPICustomers
+	_ = "STUB: not implemented"
+	return *new(mismatched.APICustomers)
 }
+
 func (c *ConverterImpl) ToAPIAddress(source mismatched.DBAddress) mismatched.APIAddress {
-	var mismatchedAPIAddress mismatched.APIAddress
-	mismatchedAPIAddress.Suburb = source.Suburb
-	mismatchedAPIAddress.Postcode = source.Postcode
-	return mismatchedAPIAddress
+	_ = "STUB: not implemented"
+	return *new(mismatched.APIAddress)
 }
+
 func (c *ConverterImpl) ToApiCustomer(source mismatched.DBCustomer) mismatched.APICustomer {
-	var mismatchedAPICustomer mismatched.APICustomer
-	mismatchedAPICustomer.APIPerson = c.mismatchedDBPersonToPMismatchedAPIPerson(source.DBPerson)
-	mismatchedAPICustomer.APIAddress = mismatched.AddressOrDefault(c, source.DBAddress)
-	return mismatchedAPICustomer
+	_ = "STUB: not implemented"
+	return *new(mismatched.APICustomer)
 }
+
 func (c *ConverterImpl) mismatchedDBPersonToPMismatchedAPIPerson(source mismatched.DBPerson) *mismatched.APIPerson {
-	var mismatchedAPIPerson mismatched.APIPerson
-	mismatchedAPIPerson.First = source.First
-	mismatchedAPIPerson.Last = source.Last
-	return &mismatchedAPIPerson
+	_ = "STUB: not implemented"
+	return nil
 }

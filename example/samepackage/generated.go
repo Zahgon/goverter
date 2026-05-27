@@ -5,12 +5,4 @@ package samepackage
 
 type ConverterImpl struct{}
 
-func (c *ConverterImpl) Convert(source *Input) *Output {
-	var pSamepackageOutput *Output
-	if source != nil {
-		var samepackageOutput Output
-		samepackageOutput.Name = (*source).Name
-		pSamepackageOutput = &samepackageOutput
-	}
-	return pSamepackageOutput
-}
+func (c *ConverterImpl) Convert(source *Input) *Output { _ = "STUB: not implemented"; return nil }

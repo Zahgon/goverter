@@ -15,12 +15,7 @@ type Converter interface {
 	ConvertApartment(source DBApartment) APIApartment
 }
 
-func SQLStringToPString(value sql.NullString) *string {
-	if value.Valid {
-		return &value.String
-	}
-	return nil
-}
+func SQLStringToPString(value sql.NullString) *string { _ = "STUB: not implemented"; return nil }
 
 type DBHouse struct {
 	Address    string

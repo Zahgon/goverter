@@ -8,7 +8,6 @@ import ignore "github.com/jmattheis/goverter/example/ignore"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source ignore.Input) ignore.Output {
-	var exampleOutput ignore.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(ignore.Output)
 }

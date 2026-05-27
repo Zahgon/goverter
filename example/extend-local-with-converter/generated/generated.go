@@ -8,37 +8,26 @@ import extendlocalwithconverter "github.com/jmattheis/goverter/example/extend-lo
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source extendlocalwithconverter.Input) extendlocalwithconverter.Output {
-	var exampleOutput extendlocalwithconverter.Output
-	exampleOutput.Animals = extendlocalwithconverter.ConvertAnimals(c, source.Animals)
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(extendlocalwithconverter.Output)
 }
+
 func (c *ConverterImpl) ConvertCats(source []extendlocalwithconverter.Cat) []extendlocalwithconverter.Animal {
-	var exampleAnimalList []extendlocalwithconverter.Animal
-	if source != nil {
-		exampleAnimalList = make([]extendlocalwithconverter.Animal, len(source))
-		for i := 0; i < len(source); i++ {
-			exampleAnimalList[i] = c.exampleCatToExampleAnimal(source[i])
-		}
-	}
-	return exampleAnimalList
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) ConvertDogs(source []extendlocalwithconverter.Dog) []extendlocalwithconverter.Animal {
-	var exampleAnimalList []extendlocalwithconverter.Animal
-	if source != nil {
-		exampleAnimalList = make([]extendlocalwithconverter.Animal, len(source))
-		for i := 0; i < len(source); i++ {
-			exampleAnimalList[i] = c.exampleDogToExampleAnimal(source[i])
-		}
-	}
-	return exampleAnimalList
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) exampleCatToExampleAnimal(source extendlocalwithconverter.Cat) extendlocalwithconverter.Animal {
-	var exampleAnimal extendlocalwithconverter.Animal
-	exampleAnimal.Name = source.Name
-	return exampleAnimal
+	_ = "STUB: not implemented"
+	return *new(extendlocalwithconverter.Animal)
 }
+
 func (c *ConverterImpl) exampleDogToExampleAnimal(source extendlocalwithconverter.Dog) extendlocalwithconverter.Animal {
-	var exampleAnimal extendlocalwithconverter.Animal
-	exampleAnimal.Name = source.Name
-	return exampleAnimal
+	_ = "STUB: not implemented"
+	return *new(extendlocalwithconverter.Animal)
 }

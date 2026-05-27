@@ -5,16 +5,11 @@ package generated
 
 import (
 	mapcustom "github.com/jmattheis/goverter/example/map-custom"
-	"strconv"
 )
 
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source mapcustom.Input) (mapcustom.Output, error) {
-	var exampleOutput mapcustom.Output
-	exampleOutput.URL = mapcustom.PrependHTTPS(source.URL)
-	exampleOutput.FullName = mapcustom.GetFullName(source)
-	exampleOutput.Age = mapcustom.DefaultAge()
-	exampleOutput.Value = strconv.Itoa(source.Value)
-	return exampleOutput, nil
+	_ = "STUB: not implemented"
+	return *new(mapcustom.Output), nil
 }

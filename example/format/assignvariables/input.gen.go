@@ -42,7 +42,6 @@ func init() {
 	}
 }
 func commonInfoToCommonInfo(source common.Info) common.Info {
-	var commonInfo common.Info
-	commonInfo.Birthplace = source.Birthplace
-	return commonInfo
+	_ = "STUB: not implemented"
+	return *new(common.Info)
 }

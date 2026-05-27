@@ -27,7 +27,6 @@ type Dog struct{ Name string }
 type Animal struct{ Name string }
 
 func ConvertAnimals(c Converter, input InputAnimals) []Animal {
-	dogs := c.ConvertDogs(input.Dogs)
-	cats := c.ConvertCats(input.Cats)
-	return append(dogs, cats...)
+	_ = "STUB: not implemented"
+	return nil
 }

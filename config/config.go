@@ -1,10 +1,6 @@
 package config
 
 import (
-	"fmt"
-	"sort"
-
-	"github.com/jmattheis/goverter/config/parse"
 	"github.com/jmattheis/goverter/enum"
 	"github.com/jmattheis/goverter/pkgload"
 )
@@ -40,36 +36,9 @@ type context struct {
 	EnumTransformers map[string]enum.Transformer
 }
 
-func Parse(raw *Raw) ([]*Converter, error) {
-	loader, err := pkgload.New(raw.WorkDir, raw.BuildTags, getPackages(raw))
-	if err != nil {
-		return nil, err
-	}
-
-	ctx := &context{Loader: loader, EnumTransformers: raw.EnumTransformers, WorkDir: raw.WorkDir}
-
-	converters := []*Converter{}
-	for _, rawConverter := range raw.Converters {
-		converter, err := parseConverter(ctx, &rawConverter, raw.Global)
-		if err != nil {
-			return nil, err
-		}
-		converters = append(converters, converter)
-	}
-
-	sort.Slice(converters, func(i, j int) bool {
-		return converters[i].Name < converters[j].Name
-	})
-
-	return converters, nil
-}
+func Parse(raw *Raw) ([]*Converter, error) { _ = "STUB: not implemented"; return nil, nil }
 
 func formatLineError(lines RawLines, t, value string, err error) error {
-	cmd, _ := parse.Command(value)
-	msg := `error parsing 'goverter:%s' at
-    %s
-    %s
-
-%s`
-	return fmt.Errorf(msg, cmd, lines.Location, t, err)
+	_ = "STUB: not implemented"
+	return nil
 }

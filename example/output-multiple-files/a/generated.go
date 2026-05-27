@@ -5,26 +5,8 @@ package a
 
 type CIntoAImpl struct{}
 
-func (c *CIntoAImpl) Convert(source []int) []int {
-	var intList []int
-	if source != nil {
-		intList = make([]int, len(source))
-		for i := 0; i < len(source); i++ {
-			intList[i] = source[i]
-		}
-	}
-	return intList
-}
+func (c *CIntoAImpl) Convert(source []int) []int { _ = "STUB: not implemented"; return nil }
 
 type RootAImpl struct{}
 
-func (c *RootAImpl) Convert(source []bool) []bool {
-	var boolList []bool
-	if source != nil {
-		boolList = make([]bool, len(source))
-		for i := 0; i < len(source); i++ {
-			boolList[i] = source[i]
-		}
-	}
-	return boolList
-}
+func (c *RootAImpl) Convert(source []bool) []bool { _ = "STUB: not implemented"; return nil }

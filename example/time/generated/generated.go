@@ -8,17 +8,13 @@ import time "github.com/jmattheis/goverter/example/time"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source time.Input) time.Output {
-	var simpleOutput time.Output
-	simpleOutput.Name = source.Name
-	simpleOutput.CreatedAt = time.ConvertTime(source.CreatedAt)
-	return simpleOutput
+	_ = "STUB: not implemented"
+	return *new(time.Output)
 }
 
 type ConverterLocallyImpl struct{}
 
 func (c *ConverterLocallyImpl) Convert(source time.Input) time.Output {
-	var simpleOutput time.Output
-	simpleOutput.Name = source.Name
-	simpleOutput.CreatedAt = time.ConvertTime(source.CreatedAt)
-	return simpleOutput
+	_ = "STUB: not implemented"
+	return *new(time.Output)
 }

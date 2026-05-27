@@ -8,7 +8,6 @@ import ignoreunexported "github.com/jmattheis/goverter/example/ignore-unexported
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source ignoreunexported.Input) ignoreunexported.Output {
-	var exampleOutput ignoreunexported.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(ignoreunexported.Output)
 }

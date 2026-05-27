@@ -10,9 +10,7 @@ type Converter interface {
 }
 
 // goverter:context dateFormat
-func FormatTime(t time.Time, dateFormat string) string {
-	return t.Format(dateFormat)
-}
+func FormatTime(t time.Time, dateFormat string) string { _ = "STUB: not implemented"; return "" }
 
 type Input struct {
 	Name      string

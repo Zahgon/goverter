@@ -15,10 +15,4 @@ type OutputPerson struct {
 	Friends []string
 }
 
-func ExtractFriendNames(persons []InputPerson) []string {
-	var names []string
-	for _, person := range persons {
-		names = append(names, person.Name)
-	}
-	return names
-}
+func ExtractFriendNames(persons []InputPerson) []string { _ = "STUB: not implemented"; return nil }

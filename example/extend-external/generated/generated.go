@@ -5,17 +5,11 @@ package generated
 
 import (
 	extendexternal "github.com/jmattheis/goverter/example/extend-external"
-	"strconv"
 )
 
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source extendexternal.Input) (extendexternal.Output, error) {
-	var exampleOutput extendexternal.Output
-	xint, err := strconv.Atoi(source.Value)
-	if err != nil {
-		return exampleOutput, err
-	}
-	exampleOutput.Value = xint
-	return exampleOutput, nil
+	_ = "STUB: not implemented"
+	return *new(extendexternal.Output), nil
 }

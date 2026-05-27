@@ -8,15 +8,11 @@ import mapidentity "github.com/jmattheis/goverter/example/map-identity"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source mapidentity.FlatPerson) mapidentity.Person {
-	var examplePerson mapidentity.Person
-	examplePerson.Name = source.Name
-	examplePerson.Age = source.Age
-	examplePerson.Address = c.exampleFlatPersonToExampleAddress(source)
-	return examplePerson
+	_ = "STUB: not implemented"
+	return *new(mapidentity.Person)
 }
+
 func (c *ConverterImpl) exampleFlatPersonToExampleAddress(source mapidentity.FlatPerson) mapidentity.Address {
-	var exampleAddress mapidentity.Address
-	exampleAddress.Street = source.Street
-	exampleAddress.ZipCode = source.ZipCode
-	return exampleAddress
+	_ = "STUB: not implemented"
+	return *new(mapidentity.Address)
 }

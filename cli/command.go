@@ -16,6 +16,6 @@ type Help struct {
 
 type Version struct{}
 
-func (*Help) _c()     {}
-func (*Generate) _c() {}
-func (*Version) _c()  {}
+func (*Help) _c()     { _ = "STUB: not implemented"; return }
+func (*Generate) _c() { _ = "STUB: not implemented"; return }
+func (*Version) _c()  { _ = "STUB: not implemented"; return }

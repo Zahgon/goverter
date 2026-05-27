@@ -2,7 +2,6 @@ package main
 
 import (
 	"os"
-	"strings"
 
 	"github.com/jmattheis/goverter/cli"
 	"github.com/jmattheis/goverter/enum"
@@ -18,12 +17,6 @@ func main() {
 }
 
 func trimPrefix(ctx enum.TransformContext) (map[string]string, error) {
-	m := map[string]string{}
-	for key := range ctx.Source.Members {
-		targetKey := strings.TrimPrefix(key, ctx.Config)
-		if _, ok := ctx.Target.Members[targetKey]; ok {
-			m[key] = targetKey
-		}
-	}
-	return m, nil
+	_ = "STUB: not implemented"
+	return nil, nil
 }

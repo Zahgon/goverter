@@ -17,9 +17,7 @@ type ConverterLocally interface {
 	Convert(source Input) Output
 }
 
-func ConvertTime(t time.Time) time.Time {
-	return t
-}
+func ConvertTime(t time.Time) time.Time { _ = "STUB: not implemented"; return *new(time.Time) }
 
 type Input struct {
 	Name      string

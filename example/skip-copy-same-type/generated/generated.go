@@ -8,8 +8,6 @@ import skipcopysametype "github.com/jmattheis/goverter/example/skip-copy-same-ty
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source skipcopysametype.Input) skipcopysametype.Output {
-	var exampleOutput skipcopysametype.Output
-	exampleOutput.Name = source.Name
-	exampleOutput.ItemCounts = source.ItemCounts
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(skipcopysametype.Output)
 }

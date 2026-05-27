@@ -11,22 +11,11 @@ import (
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) FromProtobuf(source *pb.Event) *example.OutputEvent {
-	var pProtobufOutputEvent *example.OutputEvent
-	if source != nil {
-		var protobufOutputEvent example.OutputEvent
-		protobufOutputEvent.Content = (*source).Content
-		protobufOutputEvent.Priority = (*source).Priority
-		pProtobufOutputEvent = &protobufOutputEvent
-	}
-	return pProtobufOutputEvent
+	_ = "STUB: not implemented"
+	return nil
 }
+
 func (c *ConverterImpl) ToProtobuf(source *example.OutputEvent) *pb.Event {
-	var pPbEvent *pb.Event
-	if source != nil {
-		var pbEvent pb.Event
-		pbEvent.Content = (*source).Content
-		pbEvent.Priority = (*source).Priority
-		pPbEvent = &pbEvent
-	}
-	return pPbEvent
+	_ = "STUB: not implemented"
+	return nil
 }

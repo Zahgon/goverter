@@ -8,13 +8,11 @@ import nestedstruct "github.com/jmattheis/goverter/example/nested-struct"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source nestedstruct.Input) nestedstruct.Output {
-	var exampleOutput nestedstruct.Output
-	exampleOutput.Name = source.Name
-	exampleOutput.Nested = c.ConvertNested(source.Nested)
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(nestedstruct.Output)
 }
+
 func (c *ConverterImpl) ConvertNested(source nestedstruct.NestedInput) nestedstruct.NestedOutput {
-	var exampleNestedOutput nestedstruct.NestedOutput
-	exampleNestedOutput.Surname = source.LastName
-	return exampleNestedOutput
+	_ = "STUB: not implemented"
+	return *new(nestedstruct.NestedOutput)
 }

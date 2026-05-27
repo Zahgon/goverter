@@ -13,9 +13,8 @@ More detailed
 type MultiLineImpl struct{}
 
 func (c *MultiLineImpl) Convert(source structcomment.Input) structcomment.Output {
-	var exampleOutput structcomment.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(structcomment.Output)
 }
 
 // MyConverterImpl
@@ -24,16 +23,14 @@ func (c *MultiLineImpl) Convert(source structcomment.Input) structcomment.Output
 type MultipleSingleLineImpl struct{}
 
 func (c *MultipleSingleLineImpl) Convert(source structcomment.Input) structcomment.Output {
-	var exampleOutput structcomment.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(structcomment.Output)
 }
 
 // single comment
 type SingleCommentImpl struct{}
 
 func (c *SingleCommentImpl) Convert(source structcomment.Input) structcomment.Output {
-	var exampleOutput structcomment.Output
-	exampleOutput.Name = source.Name
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(structcomment.Output)
 }

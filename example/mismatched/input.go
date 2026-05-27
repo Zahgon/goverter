@@ -25,11 +25,11 @@ type Converter interface {
 }
 
 func AddressOrDefault(c Converter, address *DBAddress) APIAddress {
-	if address == nil {
-		// use APIAddress with default values if DBAddress is unset
-		return APIAddress{}
-	}
-	return c.ToAPIAddress(*address)
+	_ = "STUB: not implemented"
+	return *
+
+	// use APIAddress with default values if DBAddress is unset
+	new(APIAddress)
 }
 
 type DBCustomers []DBCustomer

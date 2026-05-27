@@ -11,15 +11,8 @@ import (
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source input.Color) output.Color {
-	var outputColor output.Color
-	switch source {
-	case input.Blue:
-		outputColor = output.Blue
-	case input.Green:
-		outputColor = output.Green
-	case input.Red:
-		outputColor = output.Red
-	default: // ignored
-	}
-	return outputColor
+	_ = "STUB: not implemented"
+	return *new(output.Color)
 }
+
+// ignored

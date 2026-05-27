@@ -8,7 +8,6 @@ import anytoany "github.com/jmattheis/goverter/example/any-to-any"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source anytoany.Input) anytoany.Output {
-	var exampleOutput anytoany.Output
-	exampleOutput.Value = anytoany.ConvertAny(source.Value)
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(anytoany.Output)
 }

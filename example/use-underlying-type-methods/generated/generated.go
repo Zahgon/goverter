@@ -8,7 +8,6 @@ import useunderlyingtypemethods "github.com/jmattheis/goverter/example/use-under
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source useunderlyingtypemethods.Input) useunderlyingtypemethods.Output {
-	var exampleOutput useunderlyingtypemethods.Output
-	exampleOutput.ID = useunderlyingtypemethods.OutputID(useunderlyingtypemethods.ConvertUnderlying(int(source.ID)))
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(useunderlyingtypemethods.Output)
 }

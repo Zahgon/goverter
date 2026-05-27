@@ -8,8 +8,6 @@ import matchignorecase "github.com/jmattheis/goverter/example/match-ignore-case"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source matchignorecase.Input) matchignorecase.Output {
-	var exampleOutput matchignorecase.Output
-	exampleOutput.Age = source.Age
-	exampleOutput.FULLNAME = source.Fullname
-	return exampleOutput
+	_ = "STUB: not implemented"
+	return *new(matchignorecase.Output)
 }

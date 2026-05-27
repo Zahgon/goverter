@@ -25,8 +25,7 @@ type Output struct {
 	Value string
 }
 
-func GetFullName(input Input) string {
-	return input.FirstName + " " + input.LastName
-}
-func PrependHTTPS(url string) string { return "https://" + url }
-func DefaultAge() int                { return 42 }
+func GetFullName(input Input) string { _ = "STUB: not implemented"; return "" }
+
+func PrependHTTPS(url string) string { _ = "STUB: not implemented"; return "" }
+func DefaultAge() int                { _ = "STUB: not implemented"; return 0 }

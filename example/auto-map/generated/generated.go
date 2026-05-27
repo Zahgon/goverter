@@ -8,10 +8,6 @@ import automap "github.com/jmattheis/goverter/example/auto-map"
 type ConverterImpl struct{}
 
 func (c *ConverterImpl) Convert(source automap.Person) automap.FlatPerson {
-	var exampleFlatPerson automap.FlatPerson
-	exampleFlatPerson.Name = source.Name
-	exampleFlatPerson.Age = source.Age
-	exampleFlatPerson.Street = source.Address.Street
-	exampleFlatPerson.ZipCode = source.Address.ZipCode
-	return exampleFlatPerson
+	_ = "STUB: not implemented"
+	return *new(automap.FlatPerson)
 }

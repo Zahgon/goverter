@@ -8,9 +8,7 @@ type Converter interface {
 }
 
 // goverter:context db
-func QueryEditable(id int, db Database) bool {
-	return db.AllowedToEdit(id)
-}
+func QueryEditable(id int, db Database) bool { _ = "STUB: not implemented"; return false }
 
 type Database interface {
 	AllowedToEdit(id int) bool

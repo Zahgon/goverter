@@ -29,34 +29,11 @@ var BuildSteps = []builder.Builder{
 
 // Generate generates a jen.File containing converters.
 func Generate(converters []*config.Converter, c Config) (map[string][]byte, error) {
-	manager := &fileManager{Files: map[string]*managedFile{}}
-
-	for _, converter := range converters {
-		jenFile, n, err := manager.Get(converter, c)
-		if err != nil {
-			return nil, err
-		}
-
-		if err := generateConverter(converter, jenFile, n); err != nil {
-			return nil, err
-		}
-	}
-
-	return manager.renderFiles()
+	_ = "STUB: not implemented"
+	return nil, nil
 }
 
 func generateConverter(converter *config.Converter, f *jen.File, n *namer.Namer) error {
-	gen, err := setupGenerator(converter, n)
-	if err != nil {
-		return err
-	}
-
-	if err := validateMethods(gen.lookup); err != nil {
-		return err
-	}
-
-	if err := gen.buildMethods(f); err != nil {
-		return err
-	}
+	_ = "STUB: not implemented"
 	return nil
 }
